@@ -1,0 +1,19 @@
+{
+  "name": "RunForge",
+  "short_name": "RunForge",
+  "description": "Dark tactical running dashboard for an 8-week 2-mile build.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#0B0F0C",
+  "theme_color": "#0B0F0C",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "runforge/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

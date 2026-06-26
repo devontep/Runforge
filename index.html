@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#0B0F0C" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="RunForge" />
+    <title>RunForge</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="runforge/styles.css" />
+  </head>
+  <body>
+    <main class="phone-shell">
+      <section class="app-screen">
+        <div id="app"></div>
+        <nav class="bottom-tabs" aria-label="Primary navigation"></nav>
+      </section>
+    </main>
+
+    <dialog id="workoutDialog" class="modal">
+      <form method="dialog" class="modal-panel">
+        <div class="modal-head">
+          <div>
+            <p class="eyebrow" id="modalDay"></p>
+            <h2 id="modalTitle"></h2>
+          </div>
+          <button class="icon-button" value="cancel" aria-label="Close">x</button>
+        </div>
+        <div id="modalBody"></div>
+        <menu class="modal-actions">
+          <button class="secondary-button" value="cancel">Close</button>
+          <button id="modalComplete" class="primary-button" value="default">Mark Complete</button>
+        </menu>
+      </form>
+    </dialog>
+
+    <script src="runforge/app.js"></script>
+    <script>
+      if ("serviceWorker" in navigator) {
+        window.addEventListener("load", () => {
+          navigator.serviceWorker.register("service-worker.js").catch(() => {});
+        });
+      }
+    </script>
+  </body>
+</html>
